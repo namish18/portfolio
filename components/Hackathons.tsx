@@ -34,6 +34,7 @@ const hackathons: Hackathon[] = [
         title: "PL Genesis",
         position: "Winner",
         rank: "#1",
+        image: "/hackathons/plgenesis.jpg",
     },
     {
         title: "Hackfest IIT Dhanbad",
