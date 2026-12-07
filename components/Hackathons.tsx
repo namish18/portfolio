@@ -4,7 +4,14 @@ import ScrollReveal from "./ScrollReveal";
 import { motion } from "framer-motion";
 import { FaTrophy } from "react-icons/fa";
 
-const hackathons = [
+interface Hackathon {
+    title: string;
+    position: string;
+    rank: string;
+    image?: string;
+}
+
+const hackathons: Hackathon[] = [
     {
         title: "BPUT Hackathon 2024",
         position: "Winner",
@@ -22,6 +29,11 @@ const hackathons = [
         position: "Winner",
         rank: "#1",
         image: "/hackathons/bput25.jpeg",
+    },
+    {
+        title: "PL Genesis",
+        position: "Winner",
+        rank: "#1",
     },
     {
         title: "Hackfest IIT Dhanbad",
@@ -58,11 +70,13 @@ export default function Hackathons() {
                                 <FaTrophy />
                             </div>
                             {/* Actual image on top */}
-                            <img
-                                src={hack.image}
-                                alt={hack.title}
-                                className="hackathon-image"
-                            />
+                            {hack.image && (
+                                <img
+                                    src={hack.image}
+                                    alt={hack.title}
+                                    className="hackathon-image"
+                                />
+                            )}
                             {/* Rank badge */}
                             <div className="hackathon-rank">{hack.rank}</div>
                             {/* Always-visible bottom overlay */}

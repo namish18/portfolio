@@ -75,7 +75,7 @@ export default function About() {
                     </motion.div>
 
                     <motion.a
-                        href="https://drive.google.com/file/d/1ljMqozGS8UlLTy3cmcm20JPtX_Qhhsfk/view?usp=sharing"
+                        href="https://drive.google.com/file/d/1TMXiHVaU1pq0JhEDHLW31TGSLTvffamO/view?usp=sharing"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="about-resume-btn"

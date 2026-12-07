@@ -7,7 +7,6 @@ import { HiMenu, HiX } from "react-icons/hi";
 const navLinks = [
     { label: "About", href: "#about" },
     { label: "Skills", href: "#skills" },
-    { label: "Freelance", href: "#freelance" },
     { label: "Internships", href: "#internships" },
     { label: "Hackathons", href: "#hackathons" },
     { label: "Projects", href: "#projects" },

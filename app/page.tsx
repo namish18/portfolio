@@ -3,7 +3,6 @@
 import Navbar from "@/components/Navbar";
 import About from "@/components/About";
 import Skills from "@/components/Skills";
-import Freelance from "@/components/Freelance";
 import Internships from "@/components/Internships";
 import Hackathons from "@/components/Hackathons";
 import Projects from "@/components/Projects";
@@ -16,7 +15,6 @@ export default function Home() {
       <main className="main-container">
         <About />
         <Skills />
-        <Freelance />
         <Internships />
         <Hackathons />
         <Projects />

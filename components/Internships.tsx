@@ -20,7 +20,7 @@ const internships = [
         company: "vulneraSanentur",
         role: "Full Stack Developer",
         badge: "Intern",
-        date: "Sep 2025 — Present",
+        date: "Sep 2025 — Mar 2026",
         location: "Remote",
         logo: "/work/vulsan.png",
         bullets: [

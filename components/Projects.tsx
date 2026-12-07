@@ -2,9 +2,26 @@
 
 import ScrollReveal from "./ScrollReveal";
 import { motion } from "framer-motion";
-import { FaGithub } from "react-icons/fa";
+import { FaDatabase, FaGithub } from "react-icons/fa";
 
-const projects = [
+interface Project {
+    title: string;
+    subtitle: string;
+    description: string;
+    github: string;
+    image?: string;
+    techTags: string[];
+}
+
+const projects: Project[] = [
+    {
+        title: "DBMedic",
+        subtitle: "Autonomous PostgreSQL Diagnostic Agent",
+        description:
+            "Built an AI-powered database diagnostic and self-healing agent for PostgreSQL with Tiny Aya Global, AgentTune LoRA fine-tuning, and AuditKIT evaluation—featuring read-only root-cause analysis, human-approved DDL remediation, and a SHA-256 chained audit trail.",
+        github: "https://github.com/namish18/DBMedic",
+        techTags: ["Python", "PostgreSQL", "AI Agents", "Docker"],
+    },
     {
         title: "Turo",
         subtitle: "AI Learning Assistant",
@@ -62,15 +79,21 @@ export default function Projects() {
                             transition={{ type: "spring", stiffness: 300 }}
                         >
                             <div className="project-image-wrapper">
-                                <img
-                                    src={project.image}
-                                    alt={project.title}
-                                    style={{
-                                        width: "100%",
-                                        height: "100%",
-                                        objectFit: "cover",
-                                    }}
-                                />
+                                {project.image ? (
+                                    <img
+                                        src={project.image}
+                                        alt={project.title}
+                                        style={{
+                                            width: "100%",
+                                            height: "100%",
+                                            objectFit: "cover",
+                                        }}
+                                    />
+                                ) : (
+                                    <div className="project-image-placeholder" aria-label={project.title}>
+                                        <FaDatabase />
+                                    </div>
+                                )}
                             </div>
                             <div className="project-content">
                                 <div className="project-title-row">
